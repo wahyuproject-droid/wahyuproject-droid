@@ -11,6 +11,8 @@
 
 `DESIGN WITH INTENT. DEVELOP WITH PURPOSE.`
 
+<img src="./assets/yuuz-overview.svg" alt="Technology, AI and skill library overview" width="100%"/>
+
 </div>
 
 ---
@@ -44,48 +46,82 @@ Building modern, responsive websites, Android projects and AI-powered workflows.
 
 ## 02 / TECHNOLOGY & SKILLS
 
+<img src="./assets/skills-header.svg" width="100%" alt="Technology and skill matrix"/>
+
+**Core stack & project ecosystem**
+
 <div align="center">
 
-**WEB ENGINEERING**
+![HTML5](https://img.shields.io/badge/HTML5-17191e?style=for-the-badge&logo=html5&logoColor=d6dae1) ![CSS3](https://img.shields.io/badge/CSS3-17191e?style=for-the-badge&logo=css&logoColor=d6dae1) ![JavaScript](https://img.shields.io/badge/JavaScript-17191e?style=for-the-badge&logo=javascript&logoColor=d6dae1) ![React](https://img.shields.io/badge/React-17191e?style=for-the-badge&logo=react&logoColor=d6dae1) ![Node.js](https://img.shields.io/badge/Node.js-17191e?style=for-the-badge&logo=nodedotjs&logoColor=d6dae1) ![Python](https://img.shields.io/badge/Python-17191e?style=for-the-badge&logo=python&logoColor=d6dae1) ![PHP](https://img.shields.io/badge/PHP-17191e?style=for-the-badge&logo=php&logoColor=d6dae1)
 
-![HTML5](https://img.shields.io/badge/HTML5-15171b?style=for-the-badge&logo=html5&logoColor=d6d9df) ![CSS3](https://img.shields.io/badge/CSS3-15171b?style=for-the-badge&logo=css&logoColor=d6d9df) ![JavaScript](https://img.shields.io/badge/JavaScript-15171b?style=for-the-badge&logo=javascript&logoColor=d6d9df) ![React](https://img.shields.io/badge/React-15171b?style=for-the-badge&logo=react&logoColor=d6d9df) ![Node.js](https://img.shields.io/badge/Node.js-15171b?style=for-the-badge&logo=nodedotjs&logoColor=d6d9df)
-
-**LANGUAGES & DESIGN**
-
-![Python](https://img.shields.io/badge/Python-15171b?style=for-the-badge&logo=python&logoColor=d6d9df) ![PHP](https://img.shields.io/badge/PHP-15171b?style=for-the-badge&logo=php&logoColor=d6d9df) ![Sketch](https://img.shields.io/badge/Sketch-15171b?style=for-the-badge&logo=sketch&logoColor=d6d9df)
-
-**PROJECT ECOSYSTEM**
-
-![Android](https://img.shields.io/badge/Android-15171b?style=for-the-badge&logo=android&logoColor=d6d9df) ![Git](https://img.shields.io/badge/Git-15171b?style=for-the-badge&logo=git&logoColor=d6d9df) ![GitHub](https://img.shields.io/badge/GitHub-15171b?style=for-the-badge&logo=github&logoColor=d6d9df) ![Vercel](https://img.shields.io/badge/Vercel-15171b?style=for-the-badge&logo=vercel&logoColor=d6d9df) ![Supabase](https://img.shields.io/badge/Supabase-15171b?style=for-the-badge&logo=supabase&logoColor=d6d9df)
-
-**AI WORKFLOW FOCUS**
-
-![Prompt Engineering](https://img.shields.io/badge/PROMPT_ENGINEERING-15171b?style=for-the-badge)
-![Agent Skills](https://img.shields.io/badge/AGENT_SKILLS-15171b?style=for-the-badge)
-![UI UX](https://img.shields.io/badge/UI%2FUX-15171b?style=for-the-badge)
-![Automation](https://img.shields.io/badge/AUTOMATION-15171b?style=for-the-badge)
+![Android](https://img.shields.io/badge/Android-17191e?style=for-the-badge&logo=android&logoColor=d6dae1) ![Git](https://img.shields.io/badge/Git-17191e?style=for-the-badge&logo=git&logoColor=d6dae1) ![GitHub](https://img.shields.io/badge/GitHub-17191e?style=for-the-badge&logo=github&logoColor=d6dae1) ![Vercel](https://img.shields.io/badge/Vercel-17191e?style=for-the-badge&logo=vercel&logoColor=d6dae1) ![Supabase](https://img.shields.io/badge/Supabase-17191e?style=for-the-badge&logo=supabase&logoColor=d6dae1) ![Sketch](https://img.shields.io/badge/Sketch-17191e?style=for-the-badge&logo=sketch&logoColor=d6dae1)
 
 </div>
+
+### Full technology matrix
+
+100 topics across 10 disciplines, combining core technologies, project interests and an ongoing learning roadmap. This is not a claim of mastery or certification in every item.
+
+| Discipline | Technologies & skill topics |
+| :--- | :--- |
+| `01` **Core languages** | `HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `Python` · `PHP` · `Java` · `Kotlin` · `Rust` · `SQL` |
+| `02` **Frontend engineering** | `React` · `Next.js` · `Vite` · `Vue.js` · `Svelte` · `Tailwind CSS` · `Sass` · `Bootstrap` · `Framer Motion` · `GSAP` |
+| `03` **Backend & APIs** | `Node.js` · `Express` · `Fastify` · `NestJS` · `FastAPI` · `Flask` · `Laravel` · `REST APIs` · `GraphQL` · `WebSocket` |
+| `04` **Mobile & desktop** | `Android SDK` · `Jetpack Compose` · `Flutter` · `Dart` · `React Native` · `Expo` · `Gradle` · `Tauri` · `Electron` · `Kotlin Multiplatform` |
+| `05` **Data & storage** | `PostgreSQL` · `MySQL` · `MongoDB` · `SQLite` · `Redis` · `Supabase` · `Firebase` · `Prisma` · `Drizzle ORM` · `Vector databases` |
+| `06` **Infrastructure & tooling** | `Git` · `GitHub` · `GitHub Actions` · `Vercel` · `Netlify` · `Cloudflare` · `Docker` · `Linux` · `Bash` · `PowerShell` |
+| `07` **Design & creative** | `UI design` · `UX research` · `Figma` · `Sketch` · `Design systems` · `Wireframing` · `Prototyping` · `Motion design` · `Responsive design` · `Accessibility` |
+| `08` **AI engineering** | `Prompt engineering` · `Agent Skills` · `Context engineering` · `RAG` · `Embeddings` · `Tool calling` · `MCP` · `Structured outputs` · `LLM evaluation` · `AI workflows` |
+| `09` **Quality & security** | `Debugging` · `Code review` · `Unit testing` · `Integration testing` · `Playwright` · `Vitest` · `Jest` · `Authentication` · `Authorization` · `Performance profiling` |
+| `10` **Product & architecture** | `PRD writing` · `System design` · `API contracts` · `Technical writing` · `Database modeling` · `CI/CD` · `Observability` · `Requirements analysis` · `Release planning` · `Documentation` |
 
 ## 03 / AI WORKBENCH
 
+<img src="./assets/ai-header.svg" width="100%" alt="AI platform directory"/>
+
 <div align="center">
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-15171b?style=for-the-badge&logo=openai&logoColor=d6d9df) ![Claude](https://img.shields.io/badge/Claude-15171b?style=for-the-badge&logo=anthropic&logoColor=d6d9df) ![Gemini](https://img.shields.io/badge/Gemini-15171b?style=for-the-badge&logo=googlegemini&logoColor=d6d9df) ![DeepSeek](https://img.shields.io/badge/DeepSeek-15171b?style=for-the-badge&logo=deepseek&logoColor=d6d9df) ![Grok](https://img.shields.io/badge/Grok-15171b?style=for-the-badge&logo=x&logoColor=d6d9df) ![Perplexity](https://img.shields.io/badge/Perplexity-15171b?style=for-the-badge&logo=perplexity&logoColor=d6d9df)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-17191e?style=for-the-badge&logo=openai&logoColor=d6dae1) ![Claude](https://img.shields.io/badge/Claude-17191e?style=for-the-badge&logo=anthropic&logoColor=d6dae1) ![Gemini](https://img.shields.io/badge/Gemini-17191e?style=for-the-badge&logo=googlegemini&logoColor=d6dae1) ![DeepSeek](https://img.shields.io/badge/DeepSeek-17191e?style=for-the-badge&logo=deepseek&logoColor=d6dae1) ![Perplexity](https://img.shields.io/badge/Perplexity-17191e?style=for-the-badge&logo=perplexity&logoColor=d6dae1)
 
-![Codex](https://img.shields.io/badge/Codex-15171b?style=for-the-badge&logo=openai&logoColor=d6d9df) ![Claude Code](https://img.shields.io/badge/Claude%20Code-15171b?style=for-the-badge&logo=anthropic&logoColor=d6d9df) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-15171b?style=for-the-badge&logo=githubcopilot&logoColor=d6d9df) ![Cursor](https://img.shields.io/badge/Cursor-15171b?style=for-the-badge&logo=cursor&logoColor=d6d9df) ![Windsurf](https://img.shields.io/badge/Windsurf-15171b?style=for-the-badge&logo=windsurf&logoColor=d6d9df) ![OpenCode](https://img.shields.io/badge/OpenCode-15171b?style=for-the-badge&logo=opencode&logoColor=d6d9df)
-
-![Ollama](https://img.shields.io/badge/Ollama-15171b?style=for-the-badge&logo=ollama&logoColor=d6d9df) ![LM Studio](https://img.shields.io/badge/LM%20Studio-15171b?style=for-the-badge&logo=lmstudio&logoColor=d6d9df) ![v0](https://img.shields.io/badge/v0-15171b?style=for-the-badge&logo=vercel&logoColor=d6d9df) ![Bolt](https://img.shields.io/badge/Bolt-15171b?style=for-the-badge&logo=stackblitz&logoColor=d6d9df) ![Lovable](https://img.shields.io/badge/Lovable-15171b?style=for-the-badge&logo=lovable&logoColor=d6d9df) ![Replit](https://img.shields.io/badge/Replit-15171b?style=for-the-badge&logo=replit&logoColor=d6d9df)
+![Codex](https://img.shields.io/badge/Codex-17191e?style=for-the-badge&logo=openai&logoColor=d6dae1) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-17191e?style=for-the-badge&logo=githubcopilot&logoColor=d6dae1) ![Cursor](https://img.shields.io/badge/Cursor-17191e?style=for-the-badge&logo=cursor&logoColor=d6dae1) ![Windsurf](https://img.shields.io/badge/Windsurf-17191e?style=for-the-badge&logo=windsurf&logoColor=d6dae1) ![Ollama](https://img.shields.io/badge/Ollama-17191e?style=for-the-badge&logo=ollama&logoColor=d6dae1)
 
 </div>
 
-AI platforms listed as workflow targets and tools of interest, not claims of certified expertise or tested integrations.
+### Full AI ecosystem
 
-> **YUUZ GACOR PROMPT** — a modular AI skill library with 24 specialist skills, a universal master prompt and usage guidance for 25 AI platforms.
+80 AI products, developer tools, frameworks and services organized into 8 workflow categories. These are reference targets and areas of interest, not verified integrations or endorsements.
+
+| Category | Platforms & tools |
+| :--- | :--- |
+| `01` **Chat & reasoning** | `ChatGPT` · `Claude` · `Gemini` · `DeepSeek` · `Grok` · `Perplexity` · `Microsoft Copilot` · `Le Chat` · `Qwen Chat` · `Poe` |
+| `02` **Coding agents & IDEs** | `OpenAI Codex` · `Claude Code` · `GitHub Copilot` · `Cursor` · `Windsurf` · `Gemini CLI` · `OpenCode` · `Cline` · `Roo Code` · `Aider` |
+| `03` **AI website & app builders** | `v0` · `Bolt.new` · `Lovable` · `Replit Agent` · `Firebase Studio` · `Framer AI` · `Webflow AI` · `Uizard` · `Figma AI` · `Wix AI` |
+| `04` **Models, inference & APIs** | `OpenAI API` · `Anthropic API` · `Google AI Studio` · `Hugging Face` · `OpenRouter` · `Groq` · `Together AI` · `Fireworks AI` · `Replicate` · `Mistral AI` |
+| `05` **Local AI & orchestration** | `Ollama` · `LM Studio` · `llama.cpp` · `Open WebUI` · `Jan` · `LangChain` · `LangGraph` · `LlamaIndex` · `Haystack` · `Semantic Kernel` |
+| `06` **Automation & agent platforms** | `n8n` · `Make` · `Zapier` · `Dify` · `Flowise` · `Langflow` · `Botpress` · `CrewAI` · `Microsoft Copilot Studio` · `Voiceflow` |
+| `07` **Image, video & audio AI** | `Midjourney` · `Adobe Firefly` · `Stable Diffusion` · `FLUX` · `Runway` · `Pika` · `Sora` · `ElevenLabs` · `Suno` · `Udio` |
+| `08` **Research, writing & productivity** | `NotebookLM` · `Notion AI` · `Grammarly` · `Jasper` · `Gamma` · `Canva AI` · `Elicit` · `Consensus` · `ResearchRabbit` · `Scite` |
+
+### YUUZ GACOR PROMPT / Agent Skill Library
+
+A modular prompt and AI skill repository featuring **24 authored SKILL.md files**, a universal master prompt, AGENTS.md, and usage guidance for 25 AI platforms.
+
+| Domain | Available skills |
+| :--- | :--- |
+| AI & Automation | Prompt Engineer · Agent Builder · RAG Engineer · Automation Builder |
+| Product & Architecture | PRD Writer · Software Architect · UI/UX Designer · Technical Writer |
+| Web Engineering | Frontend · Backend · Fullstack · API Designer |
+| Mobile & Systems | Android · Cross-platform · Rust · Performance |
+| Data & Infrastructure | Database · Supabase · DevOps · Data Analyst |
+| Quality & Security | Code Reviewer · Debugger · QA Engineer · Security Reviewer |
 
 [![EXPLORE AI SKILL LIBRARY](https://img.shields.io/badge/EXPLORE_AI_SKILL_LIBRARY-e1e3e7?style=for-the-badge&logo=github&logoColor=111318)](https://github.com/wahyuproject-droid/yuuzgacorprompt)
 
+[Master Prompt](https://github.com/wahyuproject-droid/yuuzgacorprompt/blob/main/prompts/master-prompt.md) · [Browse all 24 skills](https://github.com/wahyuproject-droid/yuuzgacorprompt/tree/main/skills)
+
 ## 04 / SELECTED PROJECTS
+
+<img src="./assets/projects-header.svg" width="100%" alt="YUUZ project showcase"/>
 
 | Project | Description |
 | :--- | :--- |
@@ -95,6 +131,8 @@ AI platforms listed as workflow targets and tools of interest, not claims of cer
 | [YUUZ GAME SPACE](https://github.com/wahyuproject-droid/yuuz-game-space) | Android game utility project |
 
 ## 05 / GITHUB TELEMETRY
+
+<img src="./assets/stats-header.svg" width="100%" alt="GitHub activity dashboard"/>
 
 <div align="center">
 
